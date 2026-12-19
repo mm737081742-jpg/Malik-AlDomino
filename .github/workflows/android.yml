@@ -26,7 +26,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q Malik-AlDomino-Game-Starter-6.zip -d project
+          unzip -q Malik-AlDomino-Game-Starter-6-FIX1.zip -d project
           PROJECT_DIR=$(dirname "$(find project -type f \( -name settings.gradle.kts -o -name settings.gradle \) -print -quit)")
           test -f "$PROJECT_DIR/settings.gradle.kts" || test -f "$PROJECT_DIR/settings.gradle"
           echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
